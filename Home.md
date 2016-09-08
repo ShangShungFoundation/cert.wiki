@@ -12,6 +12,7 @@ Increasing Student Success by:
 3. Fostering a School-Wide and Inter-scholar Student Management Plans
 
 Main Features:
+
 1. Multi-organizational
 2. Supports both: complex multidisciplinary academic programs as simple _standalone_ courses
 3. Multilingual
