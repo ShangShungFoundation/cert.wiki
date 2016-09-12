@@ -6,13 +6,14 @@ It support both presidential and online classes
 
 It allows creation both, complex multidisciplinary academic programs as simple _standalone_ courses. It uses certificates as an proof of skill and knowledge acquired. Certificate can be precondition for a course access as well as a statement of it successful completition.
 
+
 Increasing Student Success by:
 
 1. Implementing a Standards-Based Curricula 
 2. Meeting the Needs of Diverse Learners
 3. Fostering a School-Wide and Inter-scholar Student Management Plans
 
-Main Features:
+## Main Features:
 
 1. Multi-organizational
 2. both: complex multidisciplinary academic programs and simple _standalone_ courses
