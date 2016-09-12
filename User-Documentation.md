@@ -3,6 +3,8 @@ index:
   * Educational Program Management
   * Didactic Resources Management
 * Course Management
+  * Course Creation
+  * Course Publication
   * Registration Management
   * Course finance Management
      * Course fee payment Management
@@ -27,14 +29,25 @@ Is component of **Didactic Module**. Corresponds to course lesson of few lessons
 2. Program Management
   * Course development oversight
   * Course results reporting: achievements, fiance etc
-3. Collaboration with Course Coordinators
+3. Collaboration with Course Coordinators### Educational Program Management
 
 ### Educational Program Management
-
-1. Creation of new Program
+#### Creation of new Educational Program
   1. Enter http://education.shangshungfoundation.org/admin/courses/educationalprogramme/add/
   2. Fill all necessary fields together with all necessary modules
   3. Create all necessary **Didactic Units** in **Didactic Module**
 
+### Didactic Resources Management
+Educational Program offers standardize Didactic Resources. 
+Didactic Resources have following applications:
+  * didactic material - public
+  * didactic material - course
+  * publicity
+  * administrative
 
+
+
+
+2. Approving submitted course
+Educational Program Manager is responsible for approving/publishing submitted course. Befor
 
