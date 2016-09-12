@@ -45,6 +45,11 @@ Didactic Resources have following applications:
   * publicity
   * administrative
 
+## Course Management
+
+Courses types:
+* Standalone courses
+* Courses following Educational Programe
 
 
 
