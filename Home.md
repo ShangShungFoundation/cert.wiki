@@ -15,7 +15,10 @@ Increasing Student Success by:
 Main Features:
 
 1. Multi-organizational
-2. Supports both: complex multidisciplinary academic programs as simple _standalone_ courses
+2. both: complex multidisciplinary academic programs and simple _standalone_ courses
 3. Multilingual
-4. Supports presential and online courses
+4. Supports residential and online courses
+5. course authoring
+6. mobile learning
+7. both asynchronous and synchronous learning
 
