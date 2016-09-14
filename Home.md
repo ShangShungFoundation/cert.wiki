@@ -49,5 +49,5 @@ Issued to particular person validating and approving defined by Certification sk
 4. Supports residential and online courses
 5. course authoring
 6. mobile learning
-7. both asynchronous and synchronous learning
+7. [Classroom Course and Synchronous Distributed Course](http://onlinelearningconsortium.org/updated-e-learning-definitions-2/)
 
