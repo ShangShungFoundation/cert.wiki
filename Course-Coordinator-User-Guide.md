@@ -21,4 +21,4 @@ When course enters “finished” or ”cancelled” state all properties got bl
 
 Once all information is completed and Course Coordinator should contact corresponding Educational Program Manager in order to publish course and start recruitment.
 
-When course enters “enrollment” state most course editable properties got blocked including fees. But he can add new attendees and students. If there is necessity to change some information Educational Program Manager must be contacted.
+When course enters “enrollment” state most course editable properties got blocked including fees. But new attendees (students) still can be added.
