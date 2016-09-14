@@ -9,11 +9,11 @@ Course Coordinator tasks:
 * preparing all necessary didactic materials
 * assisting instructor during course
 
-Course Instructor capacities:
+Course Coordinator capacities:
 * Can manage only courses where he is coordinator
 * Can add Courses, Fees, Payments (cash, bank transfer), Expenses, Hosts, Attendees, Students
 * When course enters “enrollment” state most course editable properties get blocked including fees. But he can add new attendees, expenses. If he want to change something he has to contact Educational Program Manager so he can do it.
-When course enters “finished” or” cancelled” state all properties got blocked
+When course enters “finished” or ”cancelled” state all properties got blocked
 
 ### Creating new Course
   1. Enter http://education.shangshungfoundation.org/admin/courses/coursecoordination/add/
